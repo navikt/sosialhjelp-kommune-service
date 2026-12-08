@@ -1,12 +1,12 @@
 [versions]
 coroutines = "1.11.0"
-kgraphql = "0.42.0"
-kotlin = "2.4.21"
+kgraphql = "0.43.0"
+kotlin = "2.5.0"
 ktor = "3.6.0"
 logback = "1.6.5"
 logstash = "9.0"
-nimbus = "10.10"
-prometheus = "1.17.2"
+nimbus = "10.11"
+prometheus = "1.18.0"
 version-catalog-update = "1.1.1"
 
 [libraries]
@@ -67,6 +67,6 @@ ktor-server = [
 
 [plugins]
 kotlin-plugin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
-ktfmt = "com.ncorti.ktfmt.gradle:0.27.0"
+ktfmt = "com.ncorti.ktfmt.gradle:0.29.0"
 ktor = { id = "io.ktor.plugin", version.ref = "ktor" }
 version-catalog-update = { id = "nl.littlerobots.version-catalog-update", version.ref = "version-catalog-update" }
