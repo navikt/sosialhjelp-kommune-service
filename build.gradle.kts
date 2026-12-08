@@ -12,10 +12,10 @@ version = "1.0.0"
 
 buildscript {
   dependencies {
-    classpath("org.codehaus.plexus:plexus-utils:4.1.0") {
+    classpath("org.codehaus.plexus:plexus-utils:4.2.0") {
       because("Vulnerability GHSA-6fmv-xxpf-w3cw / CVE-2025-67030")
     }
-    classpath(enforcedPlatform("com.fasterxml.jackson:jackson-bom:2.22.4"))
+    classpath(enforcedPlatform("com.fasterxml.jackson:jackson-bom:2.23.0"))
     classpath("org.apache.httpcomponents.client5:httpclient5:5.6.5")
   }
 }
@@ -63,7 +63,7 @@ dependencies {
   }
 
   // pga sårbarheter i jackson
-  implementation(enforcedPlatform("tools.jackson:jackson-bom:3.2.4"))
+  implementation(enforcedPlatform("tools.jackson:jackson-bom:3.3.0"))
 
   implementation(libs.coroutines.core)
 
