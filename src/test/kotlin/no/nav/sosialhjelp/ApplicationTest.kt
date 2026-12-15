@@ -72,7 +72,7 @@ class ApplicationTest {
                 validate { JWTPrincipal(it.payload) }
               }
             }
-          }
+          },
       ) { client ->
         externalServices {
           hosts("http://localhost:8989") {
