@@ -32,7 +32,7 @@ fun withSetup(
           Json {
             isLenient = true
             ignoreUnknownKeys = true
-          }
+          },
       )
     }
   }

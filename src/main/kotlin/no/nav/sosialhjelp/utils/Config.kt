@@ -34,9 +34,9 @@ object Config {
                         getEnvVar(
                             "AZURE_OPENID_CONFIG_JWKS_URI",
                             "http://localhost:8989/sosialhjelp/mock-alt-api/jwks/azuread",
-                        )
+                        ),
                     )
-                    .toURL()
+                    .toURL(),
             )
             .build()
   }

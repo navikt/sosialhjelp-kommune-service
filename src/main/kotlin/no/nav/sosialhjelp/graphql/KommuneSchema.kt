@@ -47,7 +47,7 @@ fun SchemaBuilder.kommuneSchema() {
               .plus(
                   getManuelleKommuner().map {
                     Kommune(kommunenummer = it, kanMottaSoknader = true, kanOppdatereStatus = false)
-                  }
+                  },
               )
               .distinctBy { it.kommunenummer }
 
@@ -127,7 +127,7 @@ private val client = HttpClient {
           prettyPrint = true
           isLenient = true
           ignoreUnknownKeys = true
-        }
+        },
     )
   }
 }
