@@ -29,7 +29,7 @@ application {
 
 repositories { mavenCentral() }
 
-kotlin { jvmToolchain(21) }
+kotlin { jvmToolchain(25) }
 
 tasks {
   val installPreCommitHook =

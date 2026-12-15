@@ -9,13 +9,13 @@ Interne henvendelser kan sendes via Slack i kanalen #team_digisos.
 
 ## Teknologi
 * Kotlin
-* JDK 21
+* JDK 25
 * Gradle
 * Ktor
 * GraphQL (KGraphQL)
 
 ### Krav
-- JDK 21
+- JDK 25
 
 ### Manuell deploy til dev
 Gjøres via GitHub Actions, se: https://github.com/navikt/sosialhjelp-kommune-service/actions/workflows/deploy_dev.yml
