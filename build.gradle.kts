@@ -12,6 +12,16 @@ version = "1.0.0"
 
 buildscript {
   dependencies {
+    constraints {
+      // Midlertidig rettelse for Log4j i Ktor-pluginens byggclasspath via Shadow.
+      // Fjern når Ktor gir Log4j Core og API 2.25.5 eller nyere uten disse constraintene.
+      add("classpath", "org.apache.logging.log4j:log4j-core:2.25.5") {
+        because("CVE-2025-68161 and CVE-2026-34477 through CVE-2026-34480")
+      }
+      add("classpath", "org.apache.logging.log4j:log4j-api:2.25.5") {
+        because("CVE-2026-49844")
+      }
+    }
     classpath("org.codehaus.plexus:plexus-utils:4.3.0") {
       because("Vulnerability GHSA-6fmv-xxpf-w3cw / CVE-2025-67030")
     }
