@@ -2,11 +2,11 @@
 coroutines = "1.11.0"
 kgraphql = "0.43.0"
 kotlin = "2.5.0"
-ktor = "3.6.2"
-logback = "1.6.8"
+ktor = "3.6.3"
+logback = "1.6.10"
 logstash = "9.0"
 nimbus = "10.11.1"
-prometheus = "1.18.0"
+prometheus = "1.18.1"
 version-catalog-update = "1.1.2"
 
 [libraries]
