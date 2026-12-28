@@ -70,7 +70,7 @@ dependencies {
   }
 
   // pga sårbarheter i jackson
-  implementation(enforcedPlatform("tools.jackson:jackson-bom:3.3.0"))
+  implementation(enforcedPlatform("tools.jackson:jackson-bom:3.3.1"))
 
   implementation(libs.coroutines.core)
 
